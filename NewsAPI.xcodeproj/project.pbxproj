@@ -75,6 +75,7 @@
 		04435B6930C71B7F00920A7B /* BannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435B6830C71B7F00920A7B /* BannerView.swift */; };
 		04435B6B30C71F1B00920A7B /* ViewModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435B6A30C71F1B00920A7B /* ViewModifiers.swift */; };
 		04435B6F30C7217A00920A7B /* ToolbarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435B6E30C7217A00920A7B /* ToolbarButton.swift */; };
+		04435B7230C75EA300920A7B /* LocalKeyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435B7130C75EA300920A7B /* LocalKeyTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -169,6 +170,7 @@
 		04435B6830C71B7F00920A7B /* BannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerView.swift; sourceTree = "<group>"; };
 		04435B6A30C71F1B00920A7B /* ViewModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifiers.swift; sourceTree = "<group>"; };
 		04435B6E30C7217A00920A7B /* ToolbarButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolbarButton.swift; sourceTree = "<group>"; };
+		04435B7130C75EA300920A7B /* LocalKeyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalKeyTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -253,6 +255,7 @@
 				04435B5430C659DA00920A7B /* FixtureClientTests.swift */,
 				04435B5630C65D6D00920A7B /* FixtureImageClientTests.swift */,
 				04435B5230C652E800920A7B /* ImageDownsamplerTests.swift */,
+				04435B7130C75EA300920A7B /* LocalKeyTests.swift */,
 				04435B4E30C647AA00920A7B /* NetworkClientTests.swift */,
 				04435B4830C634D800920A7B /* NetworkErrorTests.swift */,
 				04435B5030C64FFD00920A7B /* NetworkImageClientTests.swift */,
@@ -603,6 +606,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				04435AC530C4BECC00920A7B /* NewsResponseTests.swift in Sources */,
+				04435B7230C75EA300920A7B /* LocalKeyTests.swift in Sources */,
 				04435B6730C7145600920A7B /* NetworkImageVMTests.swift in Sources */,
 				04435B6130C70FA900920A7B /* FeedLoaderTests+LoadMore.swift in Sources */,
 				04435B4530C6308500920A7B /* TestSupport.swift in Sources */,
