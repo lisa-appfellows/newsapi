@@ -25,7 +25,8 @@ struct UnavailableView: View {
             Button(action: action) {
                 Text(buttonTitle)
                     .bold()
-                    .frame(width: 60, height: 35)
+                    .frame(height: 35)
+                    .padding(.horizontal)
             }
             .buttonStyle(.borderedProminent)
         }
